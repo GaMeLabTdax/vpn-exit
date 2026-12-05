@@ -17,10 +17,18 @@ DSH Web GUI 的「VPN 出口」悬浮徽章：随时看到当前公网出口的 
 
 ## 安装
 
-需要 DSH（桌面端或 `dsh web`）。插件以本地 link 方式安装：
+需要 DSH（桌面端或 `dsh web`）。
+
+### npm
 
 ```sh
 # 默认装进 desktop profile；--profile web 可指定其它 profile
+dsh plugin --profile desktop add dsh-vpn-exit
+```
+
+### 本地 link（开发）
+
+```sh
 node tools/install.mjs
 ```
 
