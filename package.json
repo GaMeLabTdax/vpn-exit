@@ -1,0 +1,44 @@
+{
+  "name": "dsh-vpn-exit",
+  "version": "0.1.0",
+  "description": "DSH web plugin: a floating VPN egress badge that shows the current public IP, country and city, and refreshes on demand.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "vpn",
+    "ip",
+    "egress",
+    "widget"
+  ],
+  "author": "GaMeLabTdax",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GaMeLabTdax/vpn-exit.git"
+  },
+  "homepage": "https://github.com/GaMeLabTdax/vpn-exit#readme",
+  "bugs": {
+    "url": "https://github.com/GaMeLabTdax/vpn-exit/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dsh": ">=0.1.0-rc.5",
+      "node": ">=20"
+    }
+  },
+  "license": "MIT"
+}

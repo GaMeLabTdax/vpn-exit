@@ -1,0 +1,6 @@
+# dsh-vpn-exit —— DSH bundle patch
+# 挂载声明：DSH 启动时按 bundle 层叠加本文件，把插件行插入 loader 配置树。
+# 安装见 README（node tools/install.mjs 或 dsh plugin add link:<本仓库路径>）。
+- insert:
+    - id: dsh-vpn-exit
+      name: dsh-vpn-exit
